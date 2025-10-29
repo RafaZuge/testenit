@@ -1,0 +1,27 @@
+  /* ID - para elementos ÚNICOS */
+        #titulo-principal {
+            color: red;
+            font-size: 30px;
+        }
+        
+        #botao-login {
+            background: blue;
+            color: white;
+            padding: 10px;
+        }
+        
+        /* CLASS - para elementos MÚLTIPLOS */
+        .produto {
+            background: lightgray;
+            padding: 15px;
+            margin: 10px;
+        }
+        
+        .destaque {
+            border: 2px solid green;
+        }
+        
+        .preco {
+            color: darkgreen;
+            font-weight: bold;
+        }
